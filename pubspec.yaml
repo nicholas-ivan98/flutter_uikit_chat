@@ -1,4 +1,4 @@
-name: stream_chat_flutter_workspace
+name: flutter_uikit_chat_workspace
 
 environment:
   sdk: ^3.6.2

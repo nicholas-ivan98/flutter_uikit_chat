@@ -26,7 +26,8 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  stream_chat_flutter: ^9.20.0
+  stream_chat_flutter:
+    path: ../stream_chat_flutter
 
 dev_dependencies:
   flutter_test:
